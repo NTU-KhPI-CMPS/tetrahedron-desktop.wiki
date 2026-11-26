@@ -14,6 +14,6 @@ A program for visualizing data on 2D and 3D models. It is designed to visualize 
 
 [User Guide](https://github.com/NTU-KhPI-CMPS/tetrahedron-desktop/blob/develop/doc/Tetrahedron%20User%20Guide.pdf)
 
-# Legal info
+## Legal info
 1. [Licence](https://github.com/NTU-KhPI-CMPS/tetrahedron-desktop/blob/develop/LICENSE)
 2. [Notice](https://github.com/NTU-KhPI-CMPS/tetrahedron-desktop/blob/develop/NOTICE)
